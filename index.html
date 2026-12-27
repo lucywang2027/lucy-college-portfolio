@@ -1519,7 +1519,7 @@ if (volleyballHighlight && window.innerWidth <= 768) {
 } 
 
 const cadImages = document.querySelectorAll(
-  '.engineering-main-image img, .engineering-thumbnails img, .engineering-more-grid img'
+  '.industrial-design-grid img, .engineering-main-image img, .engineering-thumbnails img, .engineering-more-grid img'
 );
 const cadLightbox = document.getElementById('cadLightbox');
 const cadLightboxImage = document.getElementById('cadLightboxImage');
@@ -1554,8 +1554,8 @@ document.addEventListener('DOMContentLoaded', function () {
   document.addEventListener('click', function (event) {
 
     const img = event.target.closest(
-      '.engineering-main-image img, .engineering-thumbnails img, .engineering-more-grid img'
-    );
+  '.industrial-design-grid img, .engineering-main-image img, .engineering-thumbnails img, .engineering-more-grid img'
+);
 
     if (img) {
       lightboxImage.src = img.src;
