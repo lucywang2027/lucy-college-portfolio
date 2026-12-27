@@ -3196,3 +3196,46 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+/* AWARDS & HONORS - FINAL ALIGNMENT */
+
+#awards {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  scroll-margin-top: 90px;
+}
+
+#awards .card-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+#awards .card-heading > div:last-child {
+  display: block;
+}
+
+#awards .card-heading h2 {
+  margin: 0 0 6px 0;
+}
+
+#awards .card-heading p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #718096;
+  font-weight: 400;
+}
+
+#awards .awards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  #awards .awards-grid {
+    grid-template-columns: 1fr;
+  }
+}
