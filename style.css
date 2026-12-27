@@ -3105,3 +3105,54 @@ footer {
   line-height: 1;
 }
 
+/* =========================
+   INDUSTRIAL DESIGN
+========================== */
+
+.industrial-design {
+  margin: 28px 0;
+}
+
+.industrial-design h3 {
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: #173d6b;
+  margin-bottom: 8px;
+}
+
+.industrial-design p {
+  font-size: 0.9rem;
+  color: #718096;
+  margin-bottom: 18px;
+}
+
+.industrial-design-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.industrial-design-grid figure {
+  background: #ffffff;
+  border: 1px solid #dbe6f2;
+  border-radius: 12px;
+  padding: 12px;
+  overflow: hidden;
+}
+
+.industrial-design-grid img {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+}
+
+@media (max-width: 680px) {
+  .industrial-design-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .industrial-design-grid img {
+    height: auto;
+  }
+}
