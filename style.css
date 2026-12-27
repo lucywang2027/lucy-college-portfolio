@@ -3156,53 +3156,11 @@ footer {
     height: auto;
   }
 }
-/* AWARDS & HONORS - MATCH COMMUNITY SERVICE */
+/* AWARDS & HONORS */
 
 #awards {
   width: 100%;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-#awards .card-heading {
-  display: flex;
-  align-items: flex-start;
-  gap: 16px;
-}
-
-#awards .card-heading h2 {
-  margin: 0 0 6px 0;
-}
-
-#awards .card-heading p {
-  margin: 0;
-}
-
-#awards .awards-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  width: 100%;
-}
-
-#awards .award-certificate {
-  min-width: 0;
-  width: 100%;
-  box-sizing: border-box;
-}
-
-@media (max-width: 680px) {
-  #awards .awards-grid {
-    grid-template-columns: 1fr;
-  }
-}
-/* AWARDS & HONORS - FINAL ALIGNMENT */
-
-#awards {
-  grid-column: 1 / -1;
-  width: 100%;
-  margin-left: auto;
-  margin-right: auto;
+  margin: 0 auto;
   scroll-margin-top: 90px;
 }
 
@@ -3210,31 +3168,36 @@ footer {
   display: flex;
   align-items: flex-start;
   gap: 16px;
+  margin-bottom: 18px;
 }
 
-#awards .card-heading > div:last-child {
-  display: block;
+#awards .card-heading > div {
+  display: block !important;
+  flex: 1;
+  min-width: 0;
+  margin-bottom: 0;
 }
 
 #awards .card-heading h2 {
-  margin: 0 0 6px 0;
+  margin: 0 0 6px;
 }
 
 #awards .card-heading p {
   margin: 0;
-  font-size: 0.9rem;
-  color: #718096;
-  font-weight: 400;
 }
 
 #awards .awards-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
+}
+
+#awards .award-certificate {
+  min-width: 0;
   width: 100%;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 800px) {
   #awards .awards-grid {
     grid-template-columns: 1fr;
   }
