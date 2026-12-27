@@ -3156,3 +3156,43 @@ footer {
     height: auto;
   }
 }
+/* AWARDS & HONORS - MATCH COMMUNITY SERVICE */
+
+#awards {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#awards .card-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+#awards .card-heading h2 {
+  margin: 0 0 6px 0;
+}
+
+#awards .card-heading p {
+  margin: 0;
+}
+
+#awards .awards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  width: 100%;
+}
+
+#awards .award-certificate {
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 680px) {
+  #awards .awards-grid {
+    grid-template-columns: 1fr;
+  }
+}
